@@ -1,4 +1,4 @@
-
+import threading
 from http.server import HTTPServer, BaseHTTPRequestHandler
 
 
@@ -23,7 +23,6 @@ threading.Thread(target=run_server, daemon=True).start()
 import os
 import re
 import sqlite3
-import threading
 import logging
 from datetime import datetime
 
